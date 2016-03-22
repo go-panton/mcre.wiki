@@ -9,4 +9,4 @@ For Files Resource details, see the resource representation page.
 Method | URL | HTTP Verb | Description 
 --- | --- | --- | --- 
 [copy]() | `/files/:fileId/copy` | POST | Creates a copy of a file and applies any requested updates with patch semantics.
-[get]()  `/files/:fileId` | GET | Gets a file's metadata or content by ID.
+[get]()  | `/files/:fileId` | GET | Gets a file's metadata or content by ID.
