@@ -8,6 +8,7 @@ All API access is over HTTPS, and accessed via the https://api.panton.com domain
 
 For Files Resource details, see the resource representation page.
 
-URL | HTTP Verb | Functionality 
---- | --- | --- 
-`/files/:fileId/copy` | POST | Creates a copy of a file and applies any requested updates with patch semantics. `/files/:fileId` | GET | Gets a file's metadata or content by ID.
+| URL | HTTP Verb | Functionality 
+| --- | --- | --- 
+| `/files/:fileId/copy` | POST | Creates a copy of a file and applies any requested updates with patch semantics.
+| `/files/:fileId` | GET | Gets a file's metadata or content by ID.
