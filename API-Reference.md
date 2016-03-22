@@ -10,5 +10,5 @@ For Files Resource details, see the resource representation page.
 
 | URL | HTTP Verb | Functionality 
 | --- | --- | --- 
-| `/files/:fileId/copy` | POST | Creates a copy of a file and applies any requested updates with patch semantics.
-| `/files/:fileId` | GET | Gets a file's metadata or content by ID.
+| `/files/:fileId/copy` | POST | [Creates a copy of file]()
+| `/files/:fileId` | GET | [Get file's metadata]() [Get file's content]()
