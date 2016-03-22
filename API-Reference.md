@@ -8,5 +8,5 @@ For Files Resource details, see the resource representation page.
 
 Method | HTTP Request | Description 
 --- | -------- | --- 
-[copy]() | `POST /files/:fileId/copy` | Creates a copy of a file and applies any requested updates with patch semantics.
-get | GET  /files/fileId | Gets a file's metadata or content by ID.
+[copy]() | POST `/files/:fileId/copy` | Creates a copy of a file and applies any requested updates with patch semantics.
+get | GET `/files/fileId` | Gets a file's metadata or content by ID.
