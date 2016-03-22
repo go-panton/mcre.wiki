@@ -7,5 +7,5 @@ This API reference is organized by resource type. Each resource type has one or 
 For Files Resource details, see the resource representation page.
 
 Method | HTTP Request | Description 
---- | --- | --- 
+--- | -------- | --- 
 [copy]() | `POST /files/:fileId/copy` | Creates a copy of a file and applies any requested updates with patch semantics.
