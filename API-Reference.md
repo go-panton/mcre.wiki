@@ -15,9 +15,14 @@ For Files Resource details, see the resource representation page.
 
 ## Users
 
+Users related API goes under here
+
 | URL | HTTP Verb | Functionality
 | --- | --- | ---
+| `/1/users` | POST | [User Sign Up]()
 | `/1/login` | GET | [Logging in]()
-| `/1/logout` | POST | [Logging out]() 
-
+| `/1/logout` | POST | [Logging out]()
+| `/1/users/:userID` | GET | [Retrieving User]()
+| `/1/users/:userID` | PUT | [Update User]()
+| `/1/users/:userID` | DELETE | [Delete User]()
 
