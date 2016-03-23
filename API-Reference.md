@@ -13,6 +13,11 @@ For Files Resource details, see the resource representation page.
 | `/files/:fileId/copy` | POST | [Creates a copy of file]()
 | `/files/:fileId` | GET | [Get file's metadata]() [Get file's content]()
 
+## Users
 
+| URL | HTTP Verb | Functionality
+| --- | --- | ---
+| `/1/login` | GET | [Logging in]()
+| `/1/logout` | POST | [Logging out]() 
 
 
