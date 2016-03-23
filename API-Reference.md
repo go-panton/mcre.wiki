@@ -19,10 +19,10 @@ Users related API goes under here
 
 | URL | HTTP Verb | Functionality
 | --- | --- | ---
-| `/1/users` | POST | [User Sign Up]()
-| `/1/login` | GET | [Logging in]()
-| `/1/logout` | POST | [Logging out]()
-| `/1/users/:userID` | GET | [Retrieving User]()
-| `/1/users/:userID` | PUT | [Update User]()
-| `/1/users/:userID` | DELETE | [Delete User]()
+| `/users` | POST | [User Sign Up]()
+| `/login` | GET | [Logging in]()
+| `/logout` | POST | [Logging out]()
+| `/users/:userID` | GET | [Retrieving User]()
+| `/users/:userID` | PUT | [Update User]()
+| `/users/:userID` | DELETE | [Delete User]()
 
