@@ -33,20 +33,20 @@ Called when a user is signing up. As of current the only required fields are use
 #### HTTP Request
 `POST https://localhost:8282/users/v1`
 
-#### Parameters
+##### Parameters
 None as of current
 
-#### Request Body
+##### Request Body
 | Property Name | Value | Description
 | --- | --- | ---
 | Username | string | Username set by User
 | Password | string | Password set by User  
 
-#### Response Header
+##### Response Header
 Status Code 201 if created successfully, while Status Code 500 if there was server error
 Location: https://localhost:8282/users/v1/{userid}
 
-#### Response Body
+##### Response Body
 
 The response body is encoded and pass back in json format.
 
