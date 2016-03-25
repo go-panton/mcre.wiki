@@ -19,7 +19,7 @@ Users related API goes under here
 
 | URL | HTTP Verb | Functionality
 | --- | --- | ---
-| `/user` | POST | [User Sign Up]()
+| `/users` | POST | [User Sign Up]()
 | `/login` | GET | [Logging in]()
 | `/logout` | POST | [Logging out]()
 | `/users/:userID` | GET | [Retrieving User]()
