@@ -51,9 +51,9 @@ Location: https://localhost:8282/users/{userid}
 The response body is encoded and pass back in json format.
 
 `{
-    "createdat" : "2016-03-25T15:56:16.9270343+09:00"
-    "userid"    : "1"
-    "sessiontoken": "dsf2FDFW2ws"
+    "createdat" : "2016-03-25T15:56:16.9270343+09:00"  
+    "userid"    : "1"  
+    "sessiontoken": "dsf2FDFW2ws"  
 }
 `
 
