@@ -43,7 +43,7 @@ None as of current
 | Password | string | Password set by User  
 
 ##### Response Header
-Status Code 201 if created successfully, while Status Code 500 if there was server error
+Status Code: 201 if created successfully, while Status Code 500 if there was server error  
 Location: https://localhost:8282/users/v1/{userid}
 
 ##### Response Body
