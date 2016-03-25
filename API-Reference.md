@@ -49,7 +49,7 @@ None as of current
 #### Header
 ```json
 Status Code: 201 if created successfully, while Status Code 500 if there was server error  
-Location: https://localhost:8282/users/v1/{userid}
+Location: https://localhost:8282/users/v1/:userid
 ```
 #### Body
 
