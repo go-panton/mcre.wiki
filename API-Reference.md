@@ -26,3 +26,18 @@ Users related API goes under here
 | `/users/:userID` | PUT | [Update User]()
 | `/users/:userID` | DELETE | [Delete User]()
 
+### User Sign Up
+
+Called when a user is signing up. As of current the only required fields are username and password, might include e-mail address to send verification email to user.
+
+#### HTTP Request
+`POST https://localhost:8282/users/v1`
+
+#### Parameters
+None as of current
+
+#### Request Body
+| Property Name | Value | Description
+| --- | --- | ---
+| Username | string | Username set by User
+| Password | string | Password set by User  
