@@ -41,3 +41,23 @@ None as of current
 | --- | --- | ---
 | Username | string | Username set by User
 | Password | string | Password set by User  
+
+#### Response Header
+Status Code 201 if created successfully, while Status Code 500 if there was server error
+Location: https://localhost:8282/users/{userid}
+
+#### Response Body
+
+The response body is encoded and pass back in json format.
+
+`{
+    "createdat" : "2016-03-25T15:56:16.9270343+09:00"
+    "userid"    : "1"
+    "sessiontoken": "dsf2FDFW2ws"
+}`
+
+| Property Name | Value | Description
+| --- | --- | ---
+| createdat | time.Time | The time when the user is created
+| userid | int | The user id of user
+| sessiontoken | string | The session token that get assigned to user
