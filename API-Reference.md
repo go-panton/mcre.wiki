@@ -19,7 +19,7 @@ Users related API goes under here
 
 | URL | HTTP Verb | Functionality
 | --- | --- | ---
-| `/users` | POST | [User Sign Up]()
+| `/users` | POST | [User Sign Up](https://github.com/go-panton/mcre/wiki/API-Reference#user-sign-up)
 | `/login` | GET | [Logging in]()
 | `/logout` | POST | [Logging out]()
 | `/users/:userID` | GET | [Retrieving User]()
