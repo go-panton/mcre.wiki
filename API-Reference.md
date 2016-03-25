@@ -44,7 +44,7 @@ None as of current
 
 #### Response Header
 Status Code 201 if created successfully, while Status Code 500 if there was server error
-Location: https://localhost:8282/users/{userid}
+Location: https://localhost:8282/users/v1/{userid}
 
 #### Response Body
 
