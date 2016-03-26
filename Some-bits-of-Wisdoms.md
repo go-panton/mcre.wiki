@@ -1,5 +1,5 @@
 #Microservice
-At the moment, we are using `go-kit` as the fundamental base of building micro-services. Below are the discoveries, experiences and practices enlightened in the usage of `go-kit`. Hopefully it serves well to anyone who are beginners to micro-services, and of course `go-kit`.
+At the moment, we are using `go-kit` as the fundamental base for micro-services contruction. Below are the discoveries, experiences and practices enlightened in the usage of `go-kit`. Hopefully it serves well to anyone who are beginners to micro-services, and of course `go-kit`.
 
 The content of this article gets better and better overtime, the objective is to accumulate knowledges and wisdoms and pack under one compact file.
 
