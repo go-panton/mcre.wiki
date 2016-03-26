@@ -114,3 +114,10 @@ func ServerErrorEncoder(f func(w http.ResponseWriter, err error)) ServerOption {
 	return func(s *Server) { s.errorEncoder = f }
 }
 ```
+
+### BadRequest
+In our case, no badRequest could ever be triggered.
+
+### InvalidArguments
+1. trigger-point: decoding function.
+2. missing/invalid argument, expected from json.body, or query params, possibly from header.
