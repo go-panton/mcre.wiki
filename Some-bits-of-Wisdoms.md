@@ -78,7 +78,7 @@ So Instead, we could break them up into several files, and arranging them accord
 
 If we assumed the above as the golden rules to proper error handing, How did `go-kit` score?
 
-[x] ~In the case of error, immediately (or add context) return back to caller (microservice-client).~
+- [x] In the case of error, immediately (or add context) return back to caller (microservice-client).
 
 
 
