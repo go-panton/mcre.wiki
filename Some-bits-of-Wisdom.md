@@ -116,9 +116,4 @@ func ServerErrorEncoder(f func(w http.ResponseWriter, err error)) ServerOption {
 ```
 
 ### Error Handling: Decoding
-
-#### badRequest
-In our case, no badRequest could ever be triggered.
-
-#### InvalidArguments
-possibly missing/invalid argument, expected from json.body, or query params, possibly from header.
+- [x] 400#Bad Request Error
