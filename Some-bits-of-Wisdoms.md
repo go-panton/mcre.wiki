@@ -10,7 +10,46 @@ Below illustrates an overview of how data flows in micro-services.
 
 ```sh
 http-request -> [DECODE] -> [ENDPOINT (API)] -> [ENCODE] -> http-response
-```                                
+```                       
+
+`go-kit` was created to abstract away the repetitive patterns, the follow code-snippet demonstrates the core in `go-kit`:
+
+```go
+// ServeHTTP implements http.Handler.
+func (s Server) ServeHTTP(w http.ResponseWriter, r *http.Request) {
+	ctx, cancel := context.WithCancel(s.ctx)
+	defer cancel()
+
+	for _, f := range s.before {
+		ctx = f(ctx, r)
+	}
+
+	request, err := s.dec(r)
+	if err != nil {
+		s.logger.Log("err", err)
+		s.errorEncoder(w, BadRequestError{err})
+		return
+	}
+
+	response, err := s.e(ctx, request)
+	if err != nil {
+		s.logger.Log("err", err)
+		s.errorEncoder(w, err)
+		return
+	}
+
+	for _, f := range s.after {
+		f(ctx, w)
+	}
+
+	if err := s.enc(w, response); err != nil {
+		s.logger.Log("err", err)
+		s.errorEncoder(w, err)
+		return
+	}
+}
+
+```        
 
 ### service code(source file) organisation
 
