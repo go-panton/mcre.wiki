@@ -84,7 +84,7 @@ If we assumed the above as the golden rules to proper error handing, How did `go
 
 
 
-Here's how error being handled in `go-kit` (by default):
+Here's how error being handled and returned to client in `go-kit` (by default):
 
 ```go
 func defaultErrorEncoder(w http.ResponseWriter, err error) {
@@ -98,7 +98,7 @@ func defaultErrorEncoder(w http.ResponseWriter, err error) {
 ```
 
 As you may have observed, the default error handling offers by `go-kit` pretty general and limited:
-- `BadRequestError` are fired upon error returns by DECODER.
--  Any possible errors return by API/ENCODER will be regarded as `StatusInternalServerError`.
+- `BadRequestError` are fired upon error returns by DECODER. (which is correct & should be enforced)
+-  Any possible errors return by API/ENCODER will be regarded as `StatusInternalServerError`. (no good, you want to be able to specify the error code)
 
-you could extend the above, with `errorEncoder`.
+To solve the item#2, use `errorEncoder`.
