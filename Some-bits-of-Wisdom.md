@@ -116,4 +116,4 @@ func ServerErrorEncoder(f func(w http.ResponseWriter, err error)) ServerOption {
 ```
 
 ### Error Handling: Decoding
-- [x] 400#Bad Request Error
+- [x] 400 Bad Request, The request could not be fulfilled due to the incorrect syntax of the request.
