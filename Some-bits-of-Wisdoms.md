@@ -103,3 +103,14 @@ As you may have observed, the default error handling offers by `go-kit` pretty g
 - There is no way to specify status-code, each error returns from each stage supplies only the error message body. (how to fix this??)
 
 To solve the item#2, use `errorEncoder`.
+
+```go
+// ServerErrorEncoder is used to encode errors to the http.ResponseWriter
+// whenever they're encountered in the processing of a request. Clients can
+// use this to provide custom error formatting and response codes. By default,
+// errors will be written as plain text with an appropriate, if generic,
+// status code.
+func ServerErrorEncoder(f func(w http.ResponseWriter, err error)) ServerOption {
+	return func(s *Server) { s.errorEncoder = f }
+}
+```
