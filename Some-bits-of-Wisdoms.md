@@ -92,4 +92,4 @@ As you may have observed, the default error handling offers by `go-kit` pretty g
 - `BadRequestError` are fired upon error returns by DECODER.
 -  Any possible errors return by API/ENCODER will be regarded as `StatusInternalServerError`.
 
-Luckily, you could extend by swapping the default implementation of error handling, `with errorEncoder`.
+Luckily, you could swap the default implementation of error handling, with `errorEncoder`.
