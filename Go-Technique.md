@@ -48,3 +48,14 @@ func NewServer(
 }
 ```
 
+Even though it allows configurations, but still, you can't access to Server's private attributes, to do that, you need a wrapper that is provided by Server itself, as shown below:
+```go
+// ServerErrorEncoder is used to encode errors to the http.ResponseWriter
+// whenever they're encountered in the processing of a request. Clients can
+// use this to provide custom error formatting and response codes. By default,
+// errors will be written as plain text with an appropriate, if generic,
+// status code.
+func ServerErrorEncoder(f func(w http.ResponseWriter, err error)) ServerOption {
+	return func(s *Server) { s.errorEncoder = f }
+}
+```
