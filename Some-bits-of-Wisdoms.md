@@ -74,3 +74,16 @@ So Instead, we could break them up into several files, and arranging them accord
 1. In the case of error, immediately (or add context) return back to caller (microservice-client).
 2. In http context, error is returned in a form of 2 important attributes: `{status-code, message}`. 
 3. Errors could possibly arises from these stages (decode, api, encode), and each stage has their respective error status-code to return.
+
+Here's how error being handled in `go-kit`:
+
+```go
+func defaultErrorEncoder(w http.ResponseWriter, err error) {
+	switch err.(type) {
+	case BadRequestError:
+		http.Error(w, err.Error(), http.StatusBadRequest)
+	default:
+		http.Error(w, err.Error(), http.StatusInternalServerError)
+	}
+}
+```
