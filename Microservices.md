@@ -8,6 +8,11 @@ Below illustrates how data flows in micro-services.
 http-request -> [DECODE] -> [ENDPOINT (API)] -> [ENCODE] -> http-response
 ```                                
 
+### service code(source file) organisation
+
+In general, one service = single folder(package). Inside the package, its being broken into  
+
 ## Error Handling
+
 
 
