@@ -76,7 +76,8 @@ So Instead, we could break them up into several files, and arranging them accord
 3. Errors could possibly arises from these stages (decode, api, encode), and each stage has their respective error status-code to return.
 
 
-If we assumed that as the golden rule to error handing, How did `go-kit` score?
+If we assumed the above as the golden rules to proper error handing, How did `go-kit` score?
+
 [x] ~In the case of error, immediately (or add context) return back to caller (microservice-client).~
 
 
