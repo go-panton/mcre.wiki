@@ -100,5 +100,6 @@ func defaultErrorEncoder(w http.ResponseWriter, err error) {
 As you may have observed, the default error handling offers by `go-kit` pretty general and limited:
 - `BadRequestError` are fired upon error returns by DECODER. (which is correct & should be enforced)
 -  Any possible errors return by API/ENCODER will be regarded as `StatusInternalServerError`. (no good, you want to be able to specify the error code)
+- There is no way to specify status-code, each error returns from each stage supplies only the error message body. (how to fix this??)
 
 To solve the item#2, use `errorEncoder`.
