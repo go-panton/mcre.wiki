@@ -75,7 +75,7 @@ So Instead, we could break them up into several files, and arranging them accord
 2. In http context, error is returned in a form of 2 important attributes: `{status-code, message}`. 
 3. Errors could possibly arises from these stages (decode, api, encode), and each stage has their respective error status-code to return.
 
-Here's how error being handled in `go-kit`:
+Here's how error being handled in `go-kit` (by default):
 
 ```go
 func defaultErrorEncoder(w http.ResponseWriter, err error) {
@@ -87,3 +87,9 @@ func defaultErrorEncoder(w http.ResponseWriter, err error) {
 	}
 }
 ```
+
+As you may have observed, the default error handling offers by `go-kit` pretty general and limited:
+- `BadRequestError` are fired upon error returns by DECODER.
+-  Any possible errors return by API/ENCODER will be regarded as `StatusInternalServerError`.
+
+Luckily, you could extend by swapping the default implementation of error handling, `with errorEncoder`.
