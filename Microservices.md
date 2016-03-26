@@ -17,7 +17,7 @@ Theoretically, one service = single folder(package) = single `.go` file. That me
 - service APIs.
 - struct (data-model)
 
-Although we could, but we don't have to, it's not hard to predict that this going to end up with long lines of codes in one single file. Instead, we could break them up into several files, and arranging them according to their responsibilities and cohesion.
+Although we could, but we don't have to, it's not hard to predict that each `x-service/am-the-only-file.go` has long lines of codes, and that could be bad for maintenance. Instead, we could break them up into several files, and arranging them according to their cohesiveness.
 - service.go : interface, implementation, apis.
 - endpoint.go : request/response struct, endpoint wrapper.
 - transport.go : encode/decode func, url-handlers setup.
