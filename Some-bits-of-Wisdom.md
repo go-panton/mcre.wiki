@@ -116,4 +116,8 @@ func ServerErrorEncoder(f func(w http.ResponseWriter, err error)) ServerOption {
 ```
 
 ### Error Handling: Decoding
-- [x] 400 Bad Request, The request could not be fulfilled due to the incorrect syntax of the request.
+- [x] **400 Bad Request:** The request could not be fulfilled due to the incorrect syntax of the request.
+
+Often occurs when the arguments are missing from json.body, much unlikely cases would be from: header, url, query-params, because it can be enforced with `mux-router`.  
+
+
