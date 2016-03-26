@@ -10,9 +10,14 @@ http-request -> [DECODE] -> [ENDPOINT (API)] -> [ENCODE] -> http-response
 
 ### service code(source file) organisation
 
-In general, one service = single folder(package). Inside the package, its being broken into  
+Theoretically, one service = single folder(package) = single `.go` file. That means, in a single `.go` file, there will be:
+- http-request decode function.
+- http-response encode function.
+- endpoint wrapper.
+- service APIs.
+- struct (data-model)
+
 
 ## Error Handling
-
 
 
