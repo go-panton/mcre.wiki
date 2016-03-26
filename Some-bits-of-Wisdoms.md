@@ -75,6 +75,12 @@ So Instead, we could break them up into several files, and arranging them accord
 2. In http context, error is returned in a form of 2 important attributes: `{status-code, message}`. 
 3. Errors could possibly arises from these stages (decode, api, encode), and each stage has their respective error status-code to return.
 
+
+If we assumed that as the golden rule to error handing, How did `go-kit` score?
+[x] ~In the case of error, immediately (or add context) return back to caller (microservice-client).~
+
+
+
 Here's how error being handled in `go-kit` (by default):
 
 ```go
@@ -92,4 +98,4 @@ As you may have observed, the default error handling offers by `go-kit` pretty g
 - `BadRequestError` are fired upon error returns by DECODER.
 -  Any possible errors return by API/ENCODER will be regarded as `StatusInternalServerError`.
 
-Luckily, you could swap the default implementation of error handling, with `errorEncoder`.
+you could extend the above, with `errorEncoder`.
