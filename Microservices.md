@@ -1,3 +1,5 @@
-Here's the pattern of data flow in micro-services.
+# Data Flow
+Below illustrates how data flows in micro-services.
+
 http-request -> [DECODE] -> [ENDPOINT (API)] -> [ENCODE] -> http-response
                                 
