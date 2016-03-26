@@ -1,9 +1,10 @@
 #Microservice
 At the moment, we are using `go-kit` as the fundamental base for micro-services contruction. Below are the discoveries, experiences and practices enlightened in the usage of `go-kit`. Hopefully it serves well to anyone who are beginners to micro-services, and of course `go-kit`.
 
+##Notes
 The content of this article gets better and better overtime, the objective is to accumulate knowledges and wisdoms and pack under one compact file.
 
-Some of them will be the sudden of enlightenment or understanding on a particular topic (micro-service). But I do for-see more of them will be first written on the issue ticket, and eventually when it gets matured, its essence shall be extracted and consolidated here. 
+Some of them came from the sudden of enlightenment or understanding on a particular topic in micro-services. But most of them firstly written as an issue ticket, and eventually when it gets matured, its essence will be extracted and consolidated here. 
 
 ## Data Flow
 Below illustrates an overview of how data flows in micro-services.
