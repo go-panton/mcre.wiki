@@ -115,7 +115,7 @@ func ServerErrorEncoder(f func(w http.ResponseWriter, err error)) ServerOption {
 }
 ```
 
-### Decoding Function
+### Error Handling: Decoding
 
 #### badRequest
 In our case, no badRequest could ever be triggered.
