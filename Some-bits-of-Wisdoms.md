@@ -3,7 +3,7 @@ At the moment, we are using `go-kit` as the fundamental base of micro-service. B
 
 The content of this article gets better and better overtime, the objective is to accumulate knowledges and wisdoms and pack under one compact file.
 
-Some of them will be the sudden of enlightenment or understanding on a particular topic (micro-service). But I do for-see more of them will be first written on the issue ticket, and eventually when it gets matured, its essence shall be extracted and transferred here. 
+Some of them will be the sudden of enlightenment or understanding on a particular topic (micro-service). But I do for-see more of them will be first written on the issue ticket, and eventually when it gets matured, its essence shall be extracted and consolidated here. 
 
 ## Data Flow
 Below illustrates an overview of how data flows in micro-services.
