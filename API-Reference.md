@@ -11,7 +11,7 @@ For Files Resource details, see the resource representation page.
 | URL | HTTP Verb | Functionality 
 | --- | --- | --- 
 | `/files/:fileId/copy` | POST | [Creates a copy of file]()
-| `/files/:fileId` | GET | [Get file's metadata]() [Get file's content]()
+| `/files/:fileId` | GET | [file's metadata](), [file's content]()
 
 ## Users
 
