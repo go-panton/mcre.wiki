@@ -15,9 +15,6 @@ Host: api.panton.com
 |Path Param | Value | Description
 | --- | --- | ---
 | fileId | string | File's id
-
-**Query Parameters**
-
 |Query Param | Value | Description
 | --- | --- | ---
 | alt | string | "media"
