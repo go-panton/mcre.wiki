@@ -38,7 +38,7 @@ The response body is a JSON object containing the name of the file, which is the
 ## 1.2 Partial Download
 ### Request
 
-Partial download involves downloading only a specified portion of a file. You can specify the portion of the file you want to dowload by using a byte range with the Range header. For example:
+Partial download involves downloading only a specified portion of a file. You can specify the portion of the file you want to download by using a [byte range](https://www.w3.org/Protocols/rfc2616/rfc2616-sec14.html#sec14.35) with the Range header. For example:
 
 ```http
 GET /files/${fileId}?alt=media HTTP/1.1
