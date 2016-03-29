@@ -43,6 +43,8 @@ Partial download involves downloading only a specified portion of a file. You ca
 ```http
 GET /files/${fileId}?alt=media HTTP/1.1
 Host: api.panton.com
+Range: bytes=500-999
+
 ```
 
 ### Response
