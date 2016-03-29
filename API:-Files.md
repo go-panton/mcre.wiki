@@ -9,7 +9,10 @@ Host: api.panton.com
 
 ## Response
 
-When the file upload is successful, the HTTP response is a 201 Created and the Location header which contains the URL for the file:
+When the file upload is successful, the HTTP response is a 201 Created and the Location header which contains the URL for the file.
+
+The response body is a JSON object containing the name of the file, which is the original file name prefixed with a unique identifier in order to prevent name collisions. This means you can save files with the same name, and the files will not overwrite one another.
+
 
 ```http
 Status: 201 Created
