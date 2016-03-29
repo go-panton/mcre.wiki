@@ -1,5 +1,5 @@
-# Downloading Files
-## Full Download
+# 1. Downloading Files
+## 1.1 Full Download
 ### Request
 
 To download files, you make an authorised HTTP GET request to the file's resource URL and include the query parameter `alt=media`. 
@@ -35,7 +35,7 @@ The response body is a JSON object containing the name of the file, which is the
 |---|---|
 |as|ss|
 
-## Partial Download
+## 1.2 Partial Download
 ### Request
 
 To download files, you make an authorised HTTP GET request to the file's resource URL and include the query parameter `alt=media`. 
