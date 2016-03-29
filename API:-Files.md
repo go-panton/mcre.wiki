@@ -12,15 +12,15 @@ Host: api.panton.com
 ```
 ### Parameters
 
-**Path Parameters**
-
-|Name | Value | Description
+|Path Param | Value | Description
 | --- | --- | ---
 | fileId | string | File's id
 
 **Query Parameters**
 
-alt=media
+|Query Param | Value | Description
+| --- | --- | ---
+| alt | string | "media"
 
 ### Body
 
