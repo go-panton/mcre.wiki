@@ -14,7 +14,9 @@ Host: api.panton.com
 
 **Path Parameters**
 |Name | Value | Description
-
+| --- | --- | ---
+| Username | string | Username set by User
+| Password | string | Password set by User 
 
 **Query Parameters**
 
