@@ -13,6 +13,7 @@ Host: api.panton.com
 ### Parameters
 
 **Path Parameters**
+
 |Name | Value | Description
 | --- | --- | ---
 | Username | string | Username set by User
