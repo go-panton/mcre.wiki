@@ -1,5 +1,7 @@
 # Downloading Files
-## Request
+## using alt=media
+### Request
+
 To download files, you make an authorised HTTP GET request to the file's resource URL and include the query parameter `alt=media`. 
 
 ```http
@@ -7,7 +9,7 @@ GET /files/${fileId}?alt=media HTTP/1.1
 Host: api.panton.com
 ```
 
-## Response
+### Response
 
 When the file upload is successful, the HTTP response is a 201 Created and the Location header which contains the URL for the file.
 
@@ -32,3 +34,7 @@ The response body is a JSON object containing the name of the file, which is the
 |abc|dec|
 |---|---|
 |as|ss|
+
+## Partial Download
+### Request
+
