@@ -19,9 +19,12 @@ Host: api.panton.com
 | fileId | string | File's id
 
 **Query Parameters**
+
 alt=media
 
+### Body
 
+Do not supply a request body with this method.
 
 
 
