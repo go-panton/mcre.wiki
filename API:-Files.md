@@ -28,8 +28,7 @@ Do not supply a request body with this method.
 ## Response
 
 ### HTTP Response
-```http
-GET /files/${fileId}?alt=media HTTP/1.1
-Host: api.panton.com
-```
+
+
+When the file upload is successful, the HTTP response is a 201 Created and the Location header which contains the URL for the file:
 
