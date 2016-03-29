@@ -24,8 +24,9 @@ Do not supply a request body with this method.
 
 ## Response
 
+When the file upload is successful, the HTTP response is a 201 Created and the Location header which contains the URL for the file:
+
 ### HTTP Response
 
 
-When the file upload is successful, the HTTP response is a 201 Created and the Location header which contains the URL for the file:
 
