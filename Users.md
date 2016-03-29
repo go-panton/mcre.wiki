@@ -1,5 +1,3 @@
-# Users
-
 ## Sign Up
 
 Called when a user is signing up. As of current the only required fields are username and password, might include e-mail address to send verification email to user.
