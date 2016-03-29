@@ -26,3 +26,9 @@ The response body is a JSON object containing the name of the file, which is the
   "name": "db295fb2-8a8b-49f3-aad3-dd911142f64f-hello.txt"
 }
 ```
+
+**Error**
+
+|abc|dec|
+|---|---|
+|as|ss|
