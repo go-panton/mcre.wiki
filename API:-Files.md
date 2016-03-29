@@ -11,7 +11,5 @@ Host: api.panton.com
 
 When the file upload is successful, the HTTP response is a 201 Created and the Location header which contains the URL for the file:
 
-### HTTP Response
-
 
 
