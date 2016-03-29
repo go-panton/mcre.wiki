@@ -1,9 +1,6 @@
 # Downloading Files
-
-To download files, you make an authorised HTTP GET request to the file's resource URL and include the query parameter `alt=media`. 
-
-
 ## Request
+To download files, you make an authorised HTTP GET request to the file's resource URL and include the query parameter `alt=media`. 
 
 ### HTTP Request
 ```http
