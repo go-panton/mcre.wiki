@@ -16,11 +16,10 @@ Host: api.panton.com
 
 |Name | Value | Description
 | --- | --- | ---
-| Username | string | Username set by User
-| Password | string | Password set by User 
+| fileId | string | File's id
 
 **Query Parameters**
-
+alt=media
 
 
 
