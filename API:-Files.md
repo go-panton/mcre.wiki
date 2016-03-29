@@ -11,3 +11,12 @@ curl -X POST \
   -d 'Hello, World!' \
   https://api.parse.com/1/files/hello.txt
 ```
+
+```http
+POST /task?id=1 HTTP/1.1
+Host: example.org
+Content-Type: application/json; charset=utf-8
+Content-Length: 19
+
+{"status": "ok", "extended": true}
+```
