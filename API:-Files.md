@@ -25,4 +25,11 @@ Host: api.panton.com
 Do not supply a request body with this method.
 
 
+## Response
+
+### HTTP Response
+```http
+GET /files/${fileId}?alt=media HTTP/1.1
+Host: api.panton.com
+```
 
