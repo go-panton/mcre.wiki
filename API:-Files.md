@@ -38,7 +38,7 @@ The response body is a JSON object containing the name of the file, which is the
 ## 1.2 Partial Download
 ### Request
 
-To download files, you make an authorised HTTP GET request to the file's resource URL and include the query parameter `alt=media`. 
+Partial download involves downloading only a specified portion of a file. You can specify the portion of the file you want to dowload by using a byte range with the Range header. For example:
 
 ```http
 GET /files/${fileId}?alt=media HTTP/1.1
