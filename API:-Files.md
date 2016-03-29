@@ -6,20 +6,6 @@ To download files, you make an authorised HTTP GET request to the file's resourc
 GET /files/${fileId}?alt=media HTTP/1.1
 Host: api.panton.com
 ```
-### Parameters
-
-|Path Param | Value | Description
-| --- | --- | ---
-| fileId | string | File's id
-
-|Query Param | Value | Description
-| --- | --- | ---
-| alt | string | "media"
-
-### Body
-
-Do not supply a request body with this method.
-
 
 ## Response
 
