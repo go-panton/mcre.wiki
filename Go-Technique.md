@@ -21,7 +21,7 @@ type genius struct{
 } 
 ```
 
-#### 2. wants a job. 
+#### 2. has some skills to get a job. 
 ```go
 type worker struct{
 } 
@@ -29,17 +29,16 @@ type worker struct{
 func (*worker) Job() { }
 ```
 
-#### 2. wears different identity. 
+#### 3. wears different identity. 
 ```go
-type worker struct {
+type jony struct {
     s supervisor // struct
     f father     // struct
     h husband    // struct
 } 
 ```
 
-
-#### 3. then, form a company and looking to hire with contract. 
+#### 4. then, form a company and looking to hire with contract. 
 ```go
 type entrepreneur struct{
    c contract
