@@ -6,9 +6,16 @@ This section accumulates cool/common design techniques used in Golang.
 type contract interface{} // which contains job requirements/specifications
 ```
 
-## The Genius-Kid
+## The Genius
 ```go
-type kid struct{} // which gets pretty powerful by composition technique.
+type genius struct{} // which gets pretty powerful by composition technique.
+```
+
+### Genius that are looking to outsource. 
+```go
+type genius struct{
+   c contract
+} // which gets pretty powerful by composition technique.
 ```
 
 
@@ -72,4 +79,3 @@ func ServerErrorEncoder(f func(w http.ResponseWriter, err error)) ServerOption {
 	return func(s *Server) { s.errorEncoder = f }
 }
 ```
-
