@@ -29,6 +29,16 @@ type worker struct{
 func (*worker) Job() { }
 ```
 
+#### 2. wears different identity. 
+```go
+type worker struct {
+    s supervisor // struct
+    f father     // struct
+    h husband    // struct
+} 
+```
+
+
 #### 3. then, form a company and looking to hire with contract. 
 ```go
 type entrepreneur struct{
