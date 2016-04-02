@@ -21,7 +21,7 @@ type genius struct{
 } 
 ```
 
-#### 2. has some skills to get a job. 
+#### 2. know some skills to get a job deal offers by other people/company. 
 ```go
 type worker struct{
 } 
