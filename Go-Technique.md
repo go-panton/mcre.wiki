@@ -8,7 +8,7 @@ type contract interface{} // which contains job requirements/specifications
 
 ## The Genius-Kid
 ```go
-type contract struct{} // which gets pretty powerful by composition technique.
+type kid struct{} // which gets pretty powerful by composition technique.
 ```
 
 
