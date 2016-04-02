@@ -11,14 +11,27 @@ type contract interface{} // which contains job requirements/specifications
 type genius struct{} // which gets pretty powerful by composition technique.
 ```
 
-### Genius that are looking to outsource. 
+#### wants to outsource. 
 ```go
 type genius struct{
    c contract
 } // which gets pretty powerful by composition technique.
 ```
 
+#### wants a job. 
+```go
+type genius struct{
+} 
 
+func (*genius) Job() { }
+```
+
+#### has unique characteristics 
+```go
+type genius struct{
+  charm int
+  iq    int
+} 
 ---
 
 ## Options
