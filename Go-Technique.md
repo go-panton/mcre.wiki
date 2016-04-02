@@ -52,7 +52,7 @@ In addition to what's described above: the primitive of power, plus enabling of 
 1. middleware-effect (fn pointer)
 2. long-term-relationship-effect (interface, struct)
 3. option-effect (fn pointer)
-4. indiscriminate-effect (embrace diversity: men, women, black, white, short, tall, stupid. As long you has skill for job)
+4. indiscriminate-effect (embrace diversity instead of inheritance: men, women, black, white, short, tall, stupid. As long you has skill for job)
 5. mocking-effect (interface, struct)
 
 
