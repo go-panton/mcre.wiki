@@ -38,7 +38,7 @@ type jony struct {
 } 
 ```
 
-***4. then, form a company and looking to hire with contract.***
+**4. then, form a company and looking to hire with contract.**
 ```go
 type entrepreneur struct{
    c contract
@@ -47,11 +47,15 @@ type entrepreneur struct{
 
 ### Powerful Effects
 
+In addition to what's described above: the primitive of power, plus enabling of function pointer, this is what you get:
+
 1. middleware-effect (fn pointer)
 2. long-term-relationship-effect (interface, struct)
 3. option-effect (fn pointer)
 4. indiscriminate-effect (embrace diversity: men, women, black, white, short, tall, stupid. As long you has skill for job)
 5. mocking-effect (interface, struct)
+
+
 ---
 
 ## Options
