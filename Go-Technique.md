@@ -6,32 +6,38 @@ This section accumulates cool/common design techniques used in Golang.
 type contract interface{} // which contains job requirements/specifications
 ```
 
-## The Genius
+## The Guy
+
 ```go
-type genius struct{} // which gets pretty powerful by composition technique.
+// which gets pretty powerful by composition technique (learning).
+type guy struct{} 
 ```
 
-#### wants to outsource. 
-```go
-type genius struct{
-   c contract
-} // which gets pretty powerful by composition technique.
-```
-
-#### wants a job. 
-```go
-type genius struct{
-} 
-
-func (*genius) Job() { }
-```
-
-#### has unique characteristics 
+#### 1. are distinguished by unique attributes 
 ```go
 type genius struct{
   charm int
   iq    int
 } 
+```
+
+#### 2. wants a job. 
+```go
+type worker struct{
+} 
+
+func (*worker) Job() { }
+```
+
+#### 3. then, form a company and looking to hire with contract. 
+```go
+type entrepreneur struct{
+   c contract
+} 
+```
+
+
+
 ---
 
 ## Options
