@@ -1,5 +1,18 @@
 This section accumulates cool/common design techniques used in Golang.
 
+## The Golden-Contract
+
+```go
+type contract interface{} // which contains job requirements/specifications
+```
+
+## The Genius-Kid
+```go
+type contract struct{} // which gets pretty powerful by composition technique.
+```
+
+
+---
 
 ## Options
 
