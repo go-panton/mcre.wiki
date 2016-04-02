@@ -13,7 +13,7 @@ type contract interface{} // which contains job requirements/specifications
 type guy struct{} 
 ```
 
-#### 1. are distinguished by unique attributes 
+**1. are distinguished by unique attributes**
 ```go
 type genius struct{
   charm int
@@ -21,7 +21,7 @@ type genius struct{
 } 
 ```
 
-#### 2. know some skills to get a job deal offers by other people/company. 
+**2. know some skills to get a job deal offers by other people/company.**
 ```go
 type worker struct{
 } 
@@ -29,7 +29,7 @@ type worker struct{
 func (*worker) Job() { }
 ```
 
-#### 3. wears different identity. 
+**3. wears different identity.** 
 ```go
 type jony struct {
     s supervisor // struct
@@ -38,15 +38,20 @@ type jony struct {
 } 
 ```
 
-#### 4. then, form a company and looking to hire with contract. 
+***4. then, form a company and looking to hire with contract.***
 ```go
 type entrepreneur struct{
    c contract
 } 
 ```
 
+### Powerful Effects
 
-
+1. middleware-effect (fn pointer)
+2. long-term-relationship-effect (interface, struct)
+3. option-effect (fn pointer)
+4. indiscriminate-effect (embrace diversity: men, women, black, white, short, tall, stupid. As long you has skill for job)
+5. mocking-effect (interface, struct)
 ---
 
 ## Options
