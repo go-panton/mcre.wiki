@@ -58,4 +58,6 @@ Even though it allows configurations, but still, you can't access to Server's pr
 func ServerErrorEncoder(f func(w http.ResponseWriter, err error)) ServerOption {
 	return func(s *Server) { s.errorEncoder = f }
 }
-```
+``
+---
+
