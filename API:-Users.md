@@ -69,7 +69,7 @@ Note: Should the token string get passed back in the body? might require more th
 
 | Property Name | Value | Description
 | --- | --- | ---
-| url | string | The url that the user will be redirected to.
+| userid | string | The userid that will append 
 | tokenString | string | The token that will be generated to user for the operation after login. 
 
 #### 1.2.3 Error Code
