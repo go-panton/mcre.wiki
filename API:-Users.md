@@ -17,7 +17,7 @@ None as of current
 ### HTTP Response
 
 #### Header
-```json
+```http
 Status Code: 201 if created successfully, while Status Code 500 if there was server error  
 Location: https://api.panton.com/mcre/v1/users/:userid
 ```
@@ -38,3 +38,7 @@ The response body is encoded and pass back in json format.
 | createdat | time.Time | The time when the user is created
 | userid | int | The user id of user
 | sessiontoken | string | The session token that get assigned to user
+
+# Login
+Called when a user is trying to login. 
+
