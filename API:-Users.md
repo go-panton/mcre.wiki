@@ -61,7 +61,7 @@ Status Code 200 if login is success, 400 on invalid operation (such as missing u
 #### Response Body
 ```json
 {
-  "url": "https://api.panton.com/mcre/v1/users/:userid",
+  "userid": 432424,
   "tokenString": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiYWRtaW4iOnRydWV9.TJVA95OrM7E2cBab30RMHrHDcEfxjoYZgeFONFh7HgQ"
 }
 ```
@@ -69,7 +69,7 @@ Note: Should the token string get passed back in the body? might require more th
 
 | Property Name | Value | Description
 | --- | --- | ---
-| userid | string | The userid that will append 
+| userid | int | The userid that will append 
 | tokenString | string | The token that will be generated to user for the operation after login. 
 
 #### 1.2.3 Error Code
