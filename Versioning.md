@@ -19,7 +19,7 @@ Current File - The file that is gonna get up version on
 New File - The file that is going to replaced current file
 Older version - The version that is older than current file
 
-![Versioning Explained](http://imgur.com/UC0j19g)
+[Imgur](http://i.imgur.com/UC0j19g.png)
 
 Process:
 New node created->
