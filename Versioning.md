@@ -15,13 +15,16 @@ Fmpolicy
 Prerequisite : There is a file in a system that you want to up version with a new file (currently the system doesn't check whether the new file has the same file name as the current file)
 
 Meaning of Terms I used : 
+````
 Current File - The file that is gonna get up version on
 New File - The file that is going to replaced current file
 Older version - The version that is older than current file
+````
 
 ![Imgur](http://i.imgur.com/UC0j19g.png)
 
 Process:
+````
 New node created->
 File copied onto storage folder->
 Fmedia created->
@@ -34,3 +37,4 @@ Unlink child of current file(if there is still any left)->
 Update current file's fverinfo verstate to inactive->
 Get current file's fmpolicy list and copy it to new file->
 New Convqueue created
+````
